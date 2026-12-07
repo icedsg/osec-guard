@@ -53,7 +53,7 @@ Sponsored by [osec.one](https://osec.one). MIT licensed. Every script is plain t
 | [macos](macos) | macOS 13+ | Application Firewall + pf | included ban script (pf table) | ready |
 | [android](android) | Android 10+ | settings checklist; rooted: iptables | n/a | ready |
 | [ios](ios) | iOS / iPadOS 16+ | settings checklist | n/a | ready |
-| [sniffers](sniffers) | Linux, macOS, Windows | reads connection tables, no packet capture needed | n/a | planned |
+| [sniffers](sniffers) | Linux, macOS, Windows | reads connection tables, no packet capture needed | n/a | ready |
 | [ban](ban) | all desktop and server systems | shared ban list format | n/a | planned |
 | [report](report) | all desktop and server systems | n/a | sends your bans to the shared list | planned |
 | [providers](providers) | firewalls, routers, WAFs, cloud security groups | reads the shared list | n/a | planned |
