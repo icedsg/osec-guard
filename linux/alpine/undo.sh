@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+set -eu
+case "${1:-}" in -h|--help) echo 'Usage: undo.sh [--restore BACKUP]'; exit 0;; --restore) case "$2" in *.nft) nft -f "$2";; *) iptables-restore <"$2"; ip6tables-restore <"$2.ip6";; esac;; '') if command -v nft >/dev/null; then nft delete table inet osec_guard 2>/dev/null || true; else iptables -D INPUT -j osec_guard 2>/dev/null || true; iptables -F osec_guard 2>/dev/null || true; iptables -X osec_guard 2>/dev/null || true; ip6tables -D INPUT -j osec_guard 2>/dev/null || true; ip6tables -F osec_guard 2>/dev/null || true; ip6tables -X osec_guard 2>/dev/null || true; fi;; *) echo 'Usage: undo.sh [--restore BACKUP]' >&2; exit 2;; esac
