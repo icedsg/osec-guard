@@ -50,7 +50,7 @@ Sponsored by [osec.one](https://osec.one). MIT licensed. Every script is plain t
 | [linux/arch](linux/arch) | Arch, Manjaro, EndeavourOS | nftables | fail2ban | planned |
 | [linux/alpine](linux/alpine) | Alpine (containers, small VMs) | nftables / iptables | fail2ban or the included ban script | planned |
 | [windows](windows) | Windows 10, 11, Server 2019+ | Windows Defender Firewall (netsh) | included ban script (event log 4625) | planned |
-| [macos](macos) | macOS 13+ | Application Firewall + pf | included ban script (pf table) | planned |
+| [macos](macos) | macOS 13+ | Application Firewall + pf | included ban script (pf table) | ready |
 | [android](android) | Android 10+ | settings checklist; rooted: iptables | n/a | planned |
 | [ios](ios) | iOS / iPadOS 16+ | settings checklist | n/a | planned |
 | [sniffers](sniffers) | Linux, macOS, Windows | reads connection tables, no packet capture needed | n/a | planned |
