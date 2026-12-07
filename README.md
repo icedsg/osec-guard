@@ -47,16 +47,16 @@ Sponsored by [osec.one](https://osec.one). MIT licensed. Every script is plain t
 |---|---|---|---|---|
 | [linux/debian-ubuntu](linux/debian-ubuntu) | Debian, Ubuntu, Mint, Raspberry Pi OS | nftables (ufw optional) | fail2ban | ready |
 | [linux/rhel-fedora](linux/rhel-fedora) | RHEL, Rocky, Alma, Fedora, CentOS Stream, Amazon Linux | firewalld | fail2ban | ready |
-| [linux/arch](linux/arch) | Arch, Manjaro, EndeavourOS | nftables | fail2ban | planned |
-| [linux/alpine](linux/alpine) | Alpine (containers, small VMs) | nftables / iptables | fail2ban or the included ban script | planned |
-| [windows](windows) | Windows 10, 11, Server 2019+ | Windows Defender Firewall (netsh) | included ban script (event log 4625) | planned |
+| [linux/arch](linux/arch) | Arch, Manjaro, EndeavourOS | nftables | fail2ban | ready |
+| [linux/alpine](linux/alpine) | Alpine (containers, small VMs) | nftables / iptables | fail2ban or the included ban script | ready |
+| [windows](windows) | Windows 10, 11, Server 2019+ | Windows Defender Firewall (netsh) | included ban script (event log 4625) | ready |
 | [macos](macos) | macOS 13+ | Application Firewall + pf | included ban script (pf table) | ready |
 | [android](android) | Android 10+ | settings checklist; rooted: iptables | n/a | ready |
 | [ios](ios) | iOS / iPadOS 16+ | settings checklist | n/a | ready |
 | [sniffers](sniffers) | Linux, macOS, Windows | reads connection tables, no packet capture needed | n/a | ready |
-| [ban](ban) | all desktop and server systems | shared ban list format | n/a | planned |
-| [report](report) | all desktop and server systems | n/a | sends your bans to the shared list | planned |
-| [providers](providers) | firewalls, routers, WAFs, cloud security groups | reads the shared list | n/a | planned |
+| [ban](ban) | all desktop and server systems | shared ban list format | n/a | ready |
+| [report](report) | all desktop and server systems | n/a | sends your bans to the shared list | ready |
+| [providers](providers) | firewalls, routers, WAFs, cloud security groups | reads the shared list | n/a | ready |
 
 ## Firewall baseline
 
