@@ -45,8 +45,8 @@ Sponsored by [osec.one](https://osec.one). MIT licensed. Every script is plain t
 
 | Folder | Systems | Firewall used | Ban tool | Status |
 |---|---|---|---|---|
-| [linux/debian-ubuntu](linux/debian-ubuntu) | Debian, Ubuntu, Mint, Raspberry Pi OS | nftables (ufw optional) | fail2ban | planned |
-| [linux/rhel-fedora](linux/rhel-fedora) | RHEL, Rocky, Alma, Fedora, CentOS Stream, Amazon Linux | firewalld | fail2ban | planned |
+| [linux/debian-ubuntu](linux/debian-ubuntu) | Debian, Ubuntu, Mint, Raspberry Pi OS | nftables (ufw optional) | fail2ban | ready |
+| [linux/rhel-fedora](linux/rhel-fedora) | RHEL, Rocky, Alma, Fedora, CentOS Stream, Amazon Linux | firewalld | fail2ban | ready |
 | [linux/arch](linux/arch) | Arch, Manjaro, EndeavourOS | nftables | fail2ban | planned |
 | [linux/alpine](linux/alpine) | Alpine (containers, small VMs) | nftables / iptables | fail2ban or the included ban script | planned |
 | [windows](windows) | Windows 10, 11, Server 2019+ | Windows Defender Firewall (netsh) | included ban script (event log 4625) | planned |
